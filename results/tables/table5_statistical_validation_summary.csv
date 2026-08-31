@@ -1,0 +1,10 @@
+Metric,Baseline (no fusion),Fused Multi-Task
+Mean accuracy,0.9615,0.9722
+Std deviation,0.0052,0.0079
+Min,0.9519,0.9626
+Max,0.9679,0.9840
+N runs,5,5
+Paired t-test t-statistic,1.907,1.907
+Paired t-test p-value,0.129,0.129
+Mean improvement,,0.0107
+Significant at p<0.05,No,No

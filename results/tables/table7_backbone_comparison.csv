@@ -1,0 +1,4 @@
+backbone,test_crop_acc,test_class_acc,num_params_M,model_size_MB,avg_inference_ms,test_class_acc_pct
+resnet50,,0.9837745516652434,25.09,96.02,5.97,98.38
+efficientnet_b0,0.9991460290350128,0.9782237403928267,5.0,19.37,8.19,97.82
+mobilenet_v3_large,0.9974380871050385,0.9803586678052946,3.72,14.39,6.45,98.04

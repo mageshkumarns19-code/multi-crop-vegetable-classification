@@ -1,0 +1,25 @@
+Crop,Class,Precision,Recall,F1,Support
+Brinjal,Brinjal Fruit Cracking,0.9,0.871,0.885,31
+Brinjal,Healty Brinjal,0.974,0.974,0.974,78
+Brinjal,Phomopsis Bright,0.95,0.76,0.844,25
+Brinjal,Shoot and Fruit Borer,0.955,0.964,0.959,110
+Brinjal,Wet Rot,0.872,1.0,0.932,34
+Capsicum,RipeBAD,1.0,0.993,0.997,145
+Capsicum,RipeGOOD,0.994,0.997,0.996,339
+Capsicum,UnripeBAD,0.993,0.986,0.99,148
+Capsicum,UnripeGOOD,0.981,0.987,0.984,158
+Cauliflower,AlternariaLeafSpot__,1.0,1.0,1.0,22
+Cauliflower,BacterialSoftRot__,1.0,1.0,1.0,20
+Cauliflower,BlackLeg__,0.944,1.0,0.971,17
+Cauliflower,BlackRot__,1.0,1.0,1.0,9
+Cauliflower,CabbageAphidColony__,1.0,1.0,1.0,22
+Cauliflower,CauliflowerMosaic__,1.0,1.0,1.0,13
+Cauliflower,ClubRoot__,1.0,0.955,0.977,22
+Cauliflower,DownyMildew__,0.833,0.882,0.857,17
+Cauliflower,PowderyMildew__,0.857,0.8,0.828,15
+Cauliflower,RingSpot__,1.0,1.0,1.0,15
+Cauliflower,WhiteRust__,1.0,1.0,1.0,15
+Tomato,Damaged,0.975,0.981,0.978,159
+Tomato,Old,0.994,0.985,0.989,333
+Tomato,Ripe,0.991,1.0,0.995,330
+Tomato,Unripe,0.996,0.992,0.994,265

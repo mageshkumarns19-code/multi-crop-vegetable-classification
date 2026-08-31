@@ -216,3 +216,58 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+
+# Model checkpoints (too large for GitHub — host separately, e.g. Google Drive, Hugging Face, Zenodo)
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Dataset images (never commit raw data)
+Datasets/
+*.jpg
+*.jpeg
+*.png
+!results/figures/*.png
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large generated files
+*.csv.bak
+
+
+# Model checkpoints (too large for GitHub)
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Dataset images (never commit raw data)
+Datasets/
+*.jpg
+*.jpeg
+*.png
+!results/figures/*.png
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+Study,Crops/Diseases,Architecture,Reported Accuracy,Multi-crop,Multi-task fusion
+Ferentinos (2018),"25 species, 58 disease combinations",Custom CNN,99.53%,Yes (single label type),No
+Balaji et al. (2025),"15 plant species, 47 disease classes, ~50000 images",ResNeXt,98.2% val,Yes (single label type),No
+Multi-leaf disease study (2024/25),"38 classes, 70295 train images",CNN + Adam,96.4% val,Yes,No
+Small Inception patch-based (2025),"PlantVillage, crop-agnostic",Small Inception,90.57% test,Yes,No
+Wang et al. (2020),"Rice/Wheat/Corn, 5 diseases + 1 pest each",AlexNet/VGG/ResNet + hierarchical tree,Not specified in excerpt,Yes (3 crops),"Yes - closest prior work"
+This work,"4 crops (Brinjal Capsicum Cauliflower Tomato), 24 classes: disease+infestation+ripeness+damage",ResNet50 hierarchical multi-task,"93.5-99.2% per crop (fused); Cauliflower 97.2%+/-0.8% (5-run validated)",Yes,"Yes, with heterogeneous label types - novel vs Wang et al."
